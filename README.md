@@ -1,19 +1,4 @@
-<h1 align="">🦖 Roman4404 / Open source coder </h1>
-
-###
-
-<div align="">
-  <img src="https://skillicons.dev/icons?i=cpp" height="40" alt="cplusplus logo"  />
-  <img src="https://skillicons.dev/icons?i=ts" height="40" alt="typescript logo"  />
-<img src="https://skillicons.dev/icons?i=html" height="40" alt="html"  />
-  <img src="https://skillicons.dev/icons?i=godot" height="40" alt="godot"  />
-  <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
-  <img src="https://skillicons.dev/icons?i=flask" height="40" alt="flask"  />
-  <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="sqlite"  />
-  <img src="https://skillicons.dev/icons?i=sqlite" height="40" alt="git logo"  />
-  <img src="https://skillicons.dev/icons?i=pycharm" height="40" alt="pycharm logo"  />
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"  />
-
+<h1 align="">🦖 Roman4404 / Fun coder </h1>
 
 ## My projects
 
@@ -25,6 +10,10 @@
 * SPanel - An open-source application that allows you to play audio in voice chats (using digital conversion) through your microphone.
 
 [![Available in Github](https://img.shields.io/badge/Available%20in-Github-white?style=for-the-badge&logo=github)](https://github.com/Roman4404/spanel)
+
+* Beautiful Yandex✨ - A Chrome extension that makes the ya.ru homepage cleaner and gets rid of annoying clutter.
+
+[![Available in Github](https://img.shields.io/badge/Available%20in-Github-white?style=for-the-badge&logo=github)](https://github.com/Roman4404/beautiful-yandex)
 
 ## 📫 Want to talk with me? Hit me up in my socials below.
 

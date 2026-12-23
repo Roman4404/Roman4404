@@ -1,4 +1,4 @@
-<h1 align="">🦖 Roman4404 / Siberian coder </h1>
+<h1 align="">🦖 Roman4404 / Open Source coder </h1>
 
 ## My projects
 
